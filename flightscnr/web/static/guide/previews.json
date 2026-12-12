@@ -1,0 +1,13 @@
+{
+  "dark": "wiki/assets/images/features/IMG_3367_carto_darkmap.jpg",
+  "osm": "wiki/assets/images/features/IMG_4909_dark_OSM.jpg",
+  "stadia_dark": "wiki/assets/images/features/IMG_4910_dark_stadia.jpg",
+  "black": "wiki/assets/images/features/IMG_4908_dark_flat.jpg",
+  "light": "wiki/assets/images/features/IMG_4911_light_carto.jpg",
+  "toner": "wiki/assets/images/features/IMG_4912_light_toner.jpg",
+  "vfr": "wiki/assets/images/features/IMG_3411_VFR_map.jpg",
+  "seamap": "wiki/assets/images/features/IMG_4917_nautical_seamap.jpg",
+  "streets": "wiki/assets/images/features/IMG_4913_street_ESRI.jpg",
+  "voyager": "wiki/assets/images/features/IMG_3401_voyager_map.jpg",
+  "satellite": "wiki/assets/images/features/IMG_4914_satellite_ESRI.jpg"
+}
